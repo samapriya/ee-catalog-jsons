@@ -2652,6 +2652,19 @@
     "type": "image_collection"
   },
   {
+    "docs": "https://developers.google.com/earth-engine/datasets/catalog/IMD_RAINFALL",
+    "id": "IMD/RAINFALL",
+    "license": "proprietary_non_commercial",
+    "provider": "India Meteorological Department (IMD)",
+    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/IMD/RAINFALL",
+    "tags": "climate, daily, geophysical, precipitation, weather",
+    "terms_of_use": "",
+    "thematic_group": "Weather and Climate Layers",
+    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/IMD/IMD_RAINFALL_sample.png",
+    "title": "IMD: Daily Gridded Rainfall Over India (0.25 Degree)",
+    "type": "image_collection"
+  },
+  {
     "docs": "https://developers.google.com/earth-engine/datasets/catalog/IPCC_AR6_SLP",
     "id": "IPCC/AR6/SLP",
     "license": "CC-BY-4.0",
