@@ -1888,7 +1888,7 @@
     "docs": "https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_SIMPLIFIED_500m_2015_level0",
     "id": "FAO/GAUL_SIMPLIFIED_500m/2015/level0",
     "license": "proprietary",
-    "provider": "FAO UN ",
+    "provider": "FAO UN",
     "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/FAO/GAUL_SIMPLIFIED_500m/2015/level0",
     "tags": "borders, countries, fao, gaul, infrastructure-boundaries, table, un",
     "terms_of_use": "The GAUL dataset is distributed to the United Nations and other authorized\ninternational and national institutions/agencies. FAO grants a license to\nuse, download and print the materials contained in the GAUL dataset solely\nfor non-commercial purposes and in accordance with the conditions specified\nin the data license.\n[The full GAUL Data License document](\n  https://developers.google.com/earth-engine/datasets/catalog/DataLicenseGAUL2015.pdf)\nis available for downloading. See also\n[the disclaimer](\n  https://developers.google.com/earth-engine/datasets/catalog/DisclaimerGAUL2015.pdf).\n",
@@ -10621,6 +10621,19 @@
     "type": "table"
   },
   {
+    "docs": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_R2025A_v1_age_sex",
+    "id": "WorldPop/GP/100m/R2025A/v1/age_sex",
+    "license": "CC-BY-4.0",
+    "provider": "WorldPop",
+    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WorldPop/GP/100m/R2025A/v1/age_sex",
+    "tags": "demography, population, worldpop",
+    "terms_of_use": "",
+    "thematic_group": "Population & Socioeconomic",
+    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/WorldPop/WorldPop_GP_100m_R2025A_v1_age_sex_sample.png",
+    "title": "WorldPop Global Project Population Data (R2025A): Estimated Age and Sex Structures per 100x100m Grid Square",
+    "type": "image_collection"
+  },
+  {
     "docs": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_R2025A_v1_pop",
     "id": "WorldPop/GP/100m/R2025A/v1/pop",
     "license": "CC-BY-4.0",
@@ -10644,19 +10657,6 @@
     "thematic_group": "Population & Socioeconomic",
     "thumbnail": "https://developers.google.com/earth-engine/datasets/images/WorldPop/WorldPop_GP_100m_pop_age_sex_sample.png",
     "title": "WorldPop Global Project Population Data: Estimated Age and Sex Structures of Residential Population per 100x100m Grid Square",
-    "type": "image_collection"
-  },
-  {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop_age_sex_cons_unadj",
-    "id": "WorldPop/GP/100m/pop_age_sex_cons_unadj",
-    "license": "CC-BY-4.0",
-    "provider": "WorldPop",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WorldPop/GP/100m/pop_age_sex_cons_unadj",
-    "tags": "demography, population, worldpop",
-    "terms_of_use": "",
-    "thematic_group": "Population & Socioeconomic",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/WorldPop/WorldPop_GP_100m_pop_age_sex_cons_unadj_sample.png",
-    "title": "WorldPop Global Project Population Data: Constrained Estimated Age and Sex Structures of Residential Population per 100x100m Grid Square",
     "type": "image_collection"
   },
   {
