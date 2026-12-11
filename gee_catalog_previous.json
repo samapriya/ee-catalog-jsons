@@ -8788,19 +8788,6 @@
     "type": "table"
   },
   {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2016_Counties",
-    "id": "TIGER/2016/Counties",
-    "license": "proprietary",
-    "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2016/Counties",
-    "tags": "census, county, infrastructure-boundaries, table, tiger, us",
-    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
-    "thematic_group": "Global Events Layers",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2016_Counties_sample.png",
-    "title": "TIGER: US Census Counties 2016",
-    "type": "table"
-  },
-  {
     "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2016_Roads",
     "id": "TIGER/2016/Roads",
     "license": "proprietary",
@@ -8811,45 +8798,6 @@
     "thematic_group": "Global Events Layers",
     "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2016_Roads_sample.png",
     "title": "TIGER: US Census Roads",
-    "type": "table"
-  },
-  {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2016_States",
-    "id": "TIGER/2016/States",
-    "license": "proprietary",
-    "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2016/States",
-    "tags": "census, infrastructure-boundaries, state, states, table, tiger, us",
-    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
-    "thematic_group": "Global Events Layers",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2016_States_sample.png",
-    "title": "TIGER: US Census States 2016",
-    "type": "table"
-  },
-  {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2018_Counties",
-    "id": "TIGER/2018/Counties",
-    "license": "proprietary",
-    "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2018/Counties",
-    "tags": "census, county, infrastructure-boundaries, table, tiger, us",
-    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
-    "thematic_group": "Global Events Layers",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2018_Counties_sample.png",
-    "title": "TIGER: US Census Counties 2018",
-    "type": "table"
-  },
-  {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2018_States",
-    "id": "TIGER/2018/States",
-    "license": "proprietary",
-    "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2018/States",
-    "tags": "census, infrastructure-boundaries, state, states, table, tiger, us",
-    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
-    "thematic_group": "Global Events Layers",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2018_States_sample.png",
-    "title": "TIGER: US Census States 2018",
     "type": "table"
   },
   {
@@ -8892,16 +8840,42 @@
     "type": "table"
   },
   {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2020_ZCTA5",
-    "id": "TIGER/2020/ZCTA5",
+    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_Counties",
+    "id": "TIGER/2026/Counties",
     "license": "proprietary",
     "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2020/ZCTA5",
-    "tags": "census, infrastructure-boundaries, table, tiger, us, zcta, zip-code",
-    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available to you through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
+    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2026/Counties",
+    "tags": "census, county, infrastructure-boundaries, table, tiger, us",
+    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
     "thematic_group": "Global Events Layers",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2020_ZCTA5_sample.png",
-    "title": "TIGER: US Census 5-digit ZIP Code Tabulation Areas 2020",
+    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2026_Counties_sample.png",
+    "title": "TIGER: US Census Counties 2026",
+    "type": "table"
+  },
+  {
+    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_States",
+    "id": "TIGER/2026/States",
+    "license": "proprietary",
+    "provider": "United States Census Bureau",
+    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2026/States",
+    "tags": "census, infrastructure-boundaries, states, table, tiger, us",
+    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
+    "thematic_group": "Global Events Layers",
+    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2026_States_sample.png",
+    "title": "TIGER: US Census States 2026",
+    "type": "table"
+  },
+  {
+    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_ZCTA5",
+    "id": "TIGER/2026/ZCTA5",
+    "license": "proprietary",
+    "provider": "United States Census Bureau",
+    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2026/ZCTA5",
+    "tags": "census, infrastructure-boundaries, table, tiger, us, zcta, zip-code",
+    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
+    "thematic_group": "Global Events Layers",
+    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2026_ZCTA5_sample.png",
+    "title": "TIGER: US Census 5-digit ZIP Code Tabulation Areas 2026",
     "type": "table"
   },
   {
