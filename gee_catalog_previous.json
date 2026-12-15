@@ -8749,32 +8749,6 @@
     "type": "image_collection"
   },
   {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2010_BG",
-    "id": "TIGER/2010/BG",
-    "license": "proprietary",
-    "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2010/BG",
-    "tags": "census, city, infrastructure-boundaries, neighborhood, table, tiger, urban, us",
-    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available to you through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
-    "thematic_group": "Population & Socioeconomic",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2010_BG_sample.png",
-    "title": "TIGER: US Census Block Groups (BG) 2010",
-    "type": "table"
-  },
-  {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2010_Blocks",
-    "id": "TIGER/2010/Blocks",
-    "license": "proprietary",
-    "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2010/Blocks",
-    "tags": "census, city, infrastructure-boundaries, neighborhood, table, tiger, urban, us",
-    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available to you through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
-    "thematic_group": "Population & Socioeconomic",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2010_Blocks_sample.png",
-    "title": "TIGER: US Census Blocks",
-    "type": "table"
-  },
-  {
     "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2010_Tracts_DP1",
     "id": "TIGER/2010/Tracts_DP1",
     "license": "proprietary",
@@ -8788,55 +8762,16 @@
     "type": "table"
   },
   {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2016_Roads",
-    "id": "TIGER/2016/Roads",
+    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_BG",
+    "id": "TIGER/2026/BG",
     "license": "proprietary",
     "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2016/Roads",
-    "tags": "census, infrastructure-boundaries, roads, table, tiger, us",
+    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2026/BG",
+    "tags": "census, city, infrastructure-boundaries, neighborhood, table, tiger, urban, us",
     "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
-    "thematic_group": "Global Events Layers",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2016_Roads_sample.png",
-    "title": "TIGER: US Census Roads",
-    "type": "table"
-  },
-  {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2020_BG",
-    "id": "TIGER/2020/BG",
-    "license": "proprietary",
-    "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2020/BG",
-    "tags": "census, city, infrastructure-boundaries, neighborhood, table, tiger, urban, us",
-    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available to you through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
     "thematic_group": "Population & Socioeconomic",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2020_BG_sample.png",
-    "title": "TIGER: US Census Block Groups (BG) 2020",
-    "type": "table"
-  },
-  {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2020_TABBLOCK20",
-    "id": "TIGER/2020/TABBLOCK20",
-    "license": "proprietary",
-    "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2020/TABBLOCK20",
-    "tags": "census, city, infrastructure-boundaries, neighborhood, table, tiger, urban, us",
-    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available to you through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
-    "thematic_group": "Population & Socioeconomic",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2020_TABBLOCK20_sample.png",
-    "title": "TIGER: 2020 Tabulation (Census) Block ",
-    "type": "table"
-  },
-  {
-    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2020_TRACT",
-    "id": "TIGER/2020/TRACT",
-    "license": "proprietary",
-    "provider": "United States Census Bureau",
-    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2020/TRACT",
-    "tags": "census, city, infrastructure-boundaries, neighborhood, table, tiger, urban, us",
-    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available to you through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
-    "thematic_group": "Population & Socioeconomic",
-    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2020_TRACT_sample.png",
-    "title": "TIGER: US Census Tracts",
+    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2026_BG_sample.png",
+    "title": "TIGER: US Census Block Groups (BG) 2026",
     "type": "table"
   },
   {
@@ -8853,6 +8788,19 @@
     "type": "table"
   },
   {
+    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_Roads",
+    "id": "TIGER/2026/Roads",
+    "license": "proprietary",
+    "provider": "United States Census Bureau",
+    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2026/Roads",
+    "tags": "census, infrastructure-boundaries, roads, table, tiger, us",
+    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
+    "thematic_group": "Global Events Layers",
+    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2026_Roads_sample.png",
+    "title": "TIGER: US Census Roads 2026",
+    "type": "table"
+  },
+  {
     "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_States",
     "id": "TIGER/2026/States",
     "license": "proprietary",
@@ -8863,6 +8811,32 @@
     "thematic_group": "Global Events Layers",
     "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2026_States_sample.png",
     "title": "TIGER: US Census States 2026",
+    "type": "table"
+  },
+  {
+    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_TABBLOCK20",
+    "id": "TIGER/2026/TABBLOCK20",
+    "license": "proprietary",
+    "provider": "United States Census Bureau",
+    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2026/TABBLOCK20",
+    "tags": "census, city, infrastructure-boundaries, neighborhood, table, tiger, urban, us",
+    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
+    "thematic_group": "Population & Socioeconomic",
+    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2026_TABBLOCK20_sample.png",
+    "title": "TIGER: US Census Tabulation Blocks 2026",
+    "type": "table"
+  },
+  {
+    "docs": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_TRACT",
+    "id": "TIGER/2026/TRACT",
+    "license": "proprietary",
+    "provider": "United States Census Bureau",
+    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/2026/TRACT",
+    "tags": "census, city, infrastructure-boundaries, neighborhood, table, tiger, urban, us",
+    "terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
+    "thematic_group": "Population & Socioeconomic",
+    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2026_TRACT_sample.png",
+    "title": "TIGER: US Census Tracts 2026",
     "type": "table"
   },
   {
