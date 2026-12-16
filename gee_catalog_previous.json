@@ -6942,6 +6942,19 @@
     "type": "image_collection"
   },
   {
+    "docs": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ110A1",
+    "id": "NASA/VIIRS/002/VJ110A1",
+    "license": "proprietary",
+    "provider": "NASA NSIDC DAAC at CIRES",
+    "sample_code": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/VIIRS/002/VJ110A1",
+    "tags": "cryosphere, daily, geophysical, global, nasa, noaa, nsidc, snow, viirs",
+    "terms_of_use": "These data are freely, openly, and fully available to use without\nrestrictions, provided that you cite the data according to the recommended\ncitation at\n[NSIDC Data Use and Copyright](https://nsidc.org/about/data-use-and-copyright).\nFor more information on the NASA EOSDIS Data Use Policy, see\n[NASA Earthdata Data and Information Guidance](https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance).\n\nAs a condition of using these data, you must cite the use of this data set:\n\nRiggs, G. A. and D. K. Hall. (2023). VIIRS/JPSS1 Snow Cover Daily L3 Global\n375m SIN Grid, Version 2 [Data Set]. Boulder, Colorado USA. NASA National\nSnow and Ice Data Center Distributed Active Archive Center.\n[https://doi.org/10.5067/UAJGR7WVWDDI](https://doi.org/10.5067/UAJGR7WVWDDI).\n",
+    "thematic_group": "Geophysical, Biological & Biogeochemical",
+    "thumbnail": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_VIIRS_002_VJ110A1_sample.png",
+    "title": "VJ110A1.002: VIIRS/JPSS1 Snow Cover Daily L3 Global 375m SIN Grid",
+    "type": "image_collection"
+  },
+  {
     "docs": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ146A2",
     "id": "NASA/VIIRS/002/VJ146A2",
     "license": "proprietary",
